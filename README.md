@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RISB880214MDFSNL00
+RISB880214MDFSNL00
